@@ -1,0 +1,5 @@
+How to use Code OS Developer Preview
+Tony
+Code OS Developer Preview is the preview version of Code OS Development. Now I will tell you how to use Code OS Developer Preview.
+First, download and open it. Next, do as it told you. Don¡¯t choose what it doesn¡¯t tell you to choose, or it¡¯ll get a blue screen or even RSoD. It is black and white, and there are only words. Please press in English, don¡¯t use one Chinese symbol.
+Thanks for choosing Code OS!

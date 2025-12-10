@@ -1,0 +1,151 @@
+body {
+    background-image: url("images/WIP-9th-anniversary-wallpaper-light.png");
+    background-size: cover;
+    color: chocolate;
+}
+
+header,
+#content-wrapper {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+header {
+    justify-content: right;
+}
+
+img {
+    width: 10%;
+}
+
+nav li,
+#footer-wrapper {
+    font-size: 14px;
+}
+
+#footer-wrapper {
+    flex-flow: column nowrap;
+    text-align: center;
+}
+
+nav {
+    flex: 1;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+nav a:visited {
+    color: red;
+}
+
+main {
+    flex: 3;
+}
+
+#footer-wrapper {
+    height: 60px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.photo {
+    position: absolute;
+    width: 30%;
+    height: 30%;
+    opacity: 1;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: opacity 9s ease-in-out;
+}
+
+@keyframes photoAnimation {
+    0% {
+        transform: translateY(0);
+    }
+    33% {
+        transform: translateX(100%);
+    }
+    67% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+
+.photo:nth-child(3) {
+    background-image: url('images/b-ad1.jpg');
+    animation: photoAnimation 9s infinite;
+}
+
+.photo:nth-child(2) {
+    background-image: url('images/b-ad2.jpg');
+    animation: photoAnimation 9s infinite;
+    animation-delay: 3s;
+}
+
+.photo:nth-child(1) {
+    background-image: url('images/b-ad3.jpg');
+    animation: photoAnimation 9s infinite;
+    animation-delay: 6s;
+}
+
+#adv-left {
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    visibility: hidden;
+    left: 0;
+    top: 75vh;
+}
+
+@media screen and (min-width: 800px) {
+    #adv-left {
+        visibility: visible;
+    }
+}
+
+article {
+    display: flex;
+    flex-flow: row;
+}
+
+#win1 {
+    width: 50%;
+    height: 50%;
+}
+
+#win2 {
+    width: 100%;
+    height: 50%;
+}
+
+.art1,
+.art2 {
+    display: inline-block;
+    background-color: yellowgreen;
+    color: white;
+    width: 400px;
+    height: 400px;
+    padding: 5px;
+    position: relative;
+    opacity: 0.9;
+}
+
+#ulcart {
+    width: 100%;
+    margin: 10px 0;
+}
+
+#ulcart span {
+    text-align: center;
+}
+
+#ulcart .lit {
+    background-color: hsl(20, 30%, 50%);
+    color: white;
+    padding: 5px 0;
+}

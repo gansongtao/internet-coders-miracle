@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="keywords" content="工作室"/>
+    <meta name="description" content="Internet Coders' Miracle 工作室"/>
+    <link href="style.css" rel="stylesheet"/>
+    <style>
+        body {
+            color: floralwhite;
+        }
+        video {
+            width: 30%;
+            height: 30%;
+        }
+        h2 {
+            color: blue;
+        }
+        h3 {
+            color: red;
+        }
+        h4 {
+            color: green;
+        }
+    </style>
+    <title>Code OS Beta Special Event</title>
+    <script>
+        window.onload = function () {
+            document.getElementById('login').onclick = function () {
+                window.location.href = "login.html";
+            }
+        }
+    </script>
+</head>
+
+<body>
+<header class="container">
+    <div id="logo">
+        <h1><a href="index.html"><img src="images/ICM%20Studio.jpg" alt="ICM Studio"></a><a href="index.html">Welcome to
+            the ICM Studio!</a></h1>
+    </div>
+    <div id="search">
+        <form action="search_is_not_built_yet.html" method="get">
+            <label>
+                <input type="search" placeholder="站内搜索"/>
+            </label>
+            <input type="submit" value="搜索"/>
+        </form>
+    </div>
+    <div id="login"><input type="button" value="Login"/></div>
+</header>
+<div id="content-wrapper" class="container">
+    <nav>
+        <ul>
+            <li><a href="What%20is%20ICM.html">What is ICM?</a></li>
+            <li><a href="News.html">News</a></li>
+            <li><a href="New%20Releases.html">New Releases</a></li>
+            <li><a href="ICM%20Special%20Events.html">ICM Special Events</a></li>
+            <li><a href="Code%20OS%20Test.html">Code OS Test</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>ICM Special Events:</h2>
+        <h3>Code OS Beta Special Event - Nov 2017</h3>
+        <p>See about our first event, Code OS Beta.</p>
+        <h4>Introduction</h4>
+        <audio controls="controls">
+            <source src="Code%20OS%20Beta%20Special%20Event.wav" type="audio/wav"/>
+        </audio>
+        <h4>Videos</h4>
+        <video controls="controls" autoplay="autoplay" id="video1">
+            <source src="801970748-1-16.mp4" type="video/mp4"/>
+        </video>
+        <h3>You can fill out this form to be a Code OS contributor:</h3>
+        <fieldset class="contact-form">
+            <form action="#" method="get" id="contact">
+                <label>姓名： <input type="text" name="name" id="name" required="required" pattern="^[\u4e00-\u9fa5][\u4e00-\u9fa5]{0,2}[\u4e00-\u9fa5]$" placeholder="名字需2~4个中文字符！" autofocus="autofocus" class="contact-input"></label>
+                <label>电子邮件：<input type="email" name="dzyj" id="dzyj" required="required" placeholder="电子邮件格式地址！" class="contact-input"></label>
+                <label>爱好：<input type="checkbox" name="interest" value="网络" id="interest1">C++, C
+                    <input type="checkbox" name="interest" value="数据库" id="interest2">Python
+                    <input type="checkbox" name="interest" value="编程" id="interest3">Scratch</label>
+                <input type="submit" value="提交"/>
+            </form>
+        </fieldset>
+    </main>
+</div>
+<div id="footer-wrapper" class="container">
+    <div>Building......<a href="#">[EN]</a></div>
+    <address>This site first released on 6 Nov 2017.</address>
+</div>
+</body>
+
+</html>

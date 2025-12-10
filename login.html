@@ -1,0 +1,54 @@
+<html lang="zh-CN">
+
+<head>
+	<meta charset="UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<title>Login</title>
+	<script src="main.js"></script>
+	<script>
+		function validate() {
+			let name = document.getElementById("user").value, password = document.getElementById("pass").value;
+			if (name !== "admin" || password !== "admin") {
+				alert("用户名或密码有误");
+				return false;
+			}
+			document.getElementById('login').submit();
+		}
+	</script>
+	<style>
+		body {
+			background-image: url("images/WIP-9th-anniversary-wallpaper-light.png");
+			background-size: cover;
+		}
+
+		button {
+			border: none;
+			color: white;
+		}
+	</style>
+</head>
+
+<body onload="FP_preloadImgs('button4.jpg', 'button5.jpg')">
+	<h1>Login</h1>
+	<form action="login_index.html" id="login">
+		<table>
+			<tr>
+				<td><strong>Username:</strong></td>
+				<td><label><input id="user" type="text" required="required" autofocus="autofocus" autocomplete="off"/></label></td>
+			</tr>
+			<tr>
+				<td><strong>Password:</strong></td>
+				<td><label><input id="pass" type="text" required="required" autocomplete="off"/></label></td>
+			</tr>
+		</table>
+		<button type="button" onclick="validate()">
+			<img id="img1" src="button6.jpg" height="20" width="100" alt="OK"
+				 onmouseover="FP_swapImg(1, 0, 'img1', 'button4.jpg')"
+				 onmouseout="FP_swapImg(0,0, 'img1', 'button6.jpg')"
+				 onmousedown="FP_swapImg(1,0, 'img1', 'button5.jpg')"
+				 onmouseup="FP_swapImg(0,0, 'img1', 'button4.jpg')"/>
+		</button>
+	</form>
+</body>
+
+</html>

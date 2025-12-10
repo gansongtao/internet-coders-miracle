@@ -1,0 +1,84 @@
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Scratch Forum</title>
+    <link href="style.css" rel="stylesheet"/>
+    <script>
+        function addCart(a, b) {
+            let sHtml = "<li class='lic'>";
+            sHtml += "<span>" + a + " </span>";
+            sHtml += "<span><a href='" + b + "'>Download</a></span>";
+            sHtml += "</li>";
+            return sHtml;
+        }
+        window.onload = function () {
+            let oDrag = document.querySelectorAll('img[id^="win"]');
+            for (let iCv = 0; iCv < oDrag.length; iCv++) {
+                oDrag[iCv].addEventListener("dragstart", function (e) {
+                    let oDtf = e.dataTransfer;
+                    oDtf.setData("text/html", addCart(this.title, this.alt));
+                }, false);
+            }
+            let oCart = document.getElementById("ulcart");
+            oCart.addEventListener("drop", function (e) {
+                let oDtf = e.dataTransfer, sHtml = oDtf.getData("text/html");
+                oCart.innerHTML += sHtml;
+                e.preventDefault();
+                e.stopPropagation();
+            }, false);
+            document.ondragover = function (e) {
+                e.preventDefault();
+            }
+            document.ondrop = function (e) {
+                e.preventDefault();
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-image: none;
+            background-color: deepskyblue;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="container">
+    <div id="logo">
+        <h1><a href="login_index.html"><img src="images/ICM%20Studio.jpg" alt="ICM Studio"></a><a
+                href="login_index.html">Welcome to the ICM Studio!</a></h1>
+    </div>
+    <div id="logout"><a href="index.html">Back</a></div>
+</header>
+<div id="content-wrapper" class="container">
+    <main>
+        <h2>Download Scratch</h2>
+        <p>Official Scratch website: <a href="https://scratch.mit.edu">scratch.mit.edu</a>.</p>
+        <div id="article">
+            <div class="art1">
+                <div><img src="images/vista.png" title="Windows NT 6.0" alt="https://scratch.mit.edu" id="win1"/></div>
+                <p>If your computer is Windows Vista or lower, please download Scratch 1.4.</p>
+            </div>
+            <div class="art2">
+                <div><img src="images/Windows-10-Redstone-1.jpg" title="Windows 10 RS1" alt="ms-windows-store://pdp/?ProductId=9PFGJ25JL6X3" id="win2"/></div>
+                <p>If your computer is Windows 10 1607 or higher, please download <a href="ms-windows-store://pdp/?ProductId=9PFGJ25JL6X3&mode=mini">Scratch 3</a>.</p>
+            </div>
+        </div>
+        <ul id="ulcart">
+            <li class="lit">
+                <span>Version </span>
+                <span>Download</span>
+            </li>
+        </ul>
+    </main>
+</div>
+<div id="footer-wrapper" class="container">
+    <div>Building......<a href="#">[EN]</a></div>
+    <address>This site first released on 6 Nov 2017.</address>
+</div>
+</body>
+
+</html>
